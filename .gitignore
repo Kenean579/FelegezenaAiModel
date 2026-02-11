@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+*.csv
+# If you want to include the dataset, you'll need Git LFS.
+# For now, ignoring the 191MB CSV to avoid push errors.
